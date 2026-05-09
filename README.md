@@ -1,0 +1,1 @@
+# novatek-global-industriesv2
